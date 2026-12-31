@@ -5,6 +5,7 @@
 <p align="center">
 Kệ tạm để gom file trên Mac: kéo file, lắc chuột, thả vào kệ, sang chỗ khác rồi kéo ra.<br>
 <b><a href="https://github.com/nasuchi/HAdropfile/raw/main/HAdropfile.dmg">Tải HAdropfile.dmg</a></b> · 610 KB · bản 0.6.4<br>
+Tác giả: <b>HuuAnh + Claude</b><br>
 <a href="#english">English below</a>
 </p>
 
@@ -49,6 +50,10 @@ Cần Mac chip Apple (M1 trở lên) và macOS 15 trở lên.
 
 </details>
 
+## Mã nguồn
+
+Tải [HAdropfile-source.zip](https://github.com/nasuchi/HAdropfile/raw/main/HAdropfile-source.zip), gồm toàn bộ mã nguồn của bản 0.6.4. Để tự build, cài Command Line Tools (`xcode-select --install`), giải nén rồi chạy `build.command`. Không cần Xcode. Script này sẽ cài bản vừa build đè lên HAdropfile trong Applications.
+
 ## Làm lại app bằng AI
 
 Đưa file [Huong dan AI lam HAdropfile.md](<Huong dan AI lam HAdropfile.md>) cho AI viết code. Trong đó có đủ tính năng, các đoạn mã khó và những lỗi cần tránh.
@@ -62,6 +67,8 @@ Cần Mac chip Apple (M1 trở lên) và macOS 15 trở lên.
 **HAdropfile is a temporary shelf for files on your Mac.** Drag files, shake the mouse, drop them on the shelf, go somewhere else and drag them out.
 
 **[Download HAdropfile.dmg](https://github.com/nasuchi/HAdropfile/raw/main/HAdropfile.dmg)** · 610 KB · version 0.6.4
+
+Made by **HuuAnh + Claude**
 
 ### How to use it
 
@@ -92,6 +99,10 @@ Requires an Apple silicon Mac (M1 or later) with macOS 15 or later.
 4. Look for the tray icon at the top right of your screen. The app doesn't appear in the Dock.
 
 **Why the warning?** The app isn't notarized, so Apple hasn't checked it. Open it only if you trust this source.
+
+### Source code
+
+Download [HAdropfile-source.zip](https://github.com/nasuchi/HAdropfile/raw/main/HAdropfile-source.zip) for the full source of version 0.6.4. To build it, install Command Line Tools (`xcode-select --install`), unzip, and run `build.command`. Xcode isn't needed. The script installs the new build over HAdropfile in Applications.
 
 ### Rebuild it with AI
 
