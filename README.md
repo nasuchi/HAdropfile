@@ -58,6 +58,10 @@ Tải [HAdropfile-source.zip](https://github.com/nasuchi/HAdropfile/raw/main/HAd
 
 Đưa file [Huong dan AI lam HAdropfile.md](<Huong dan AI lam HAdropfile.md>) cho AI viết code. Trong đó có đủ tính năng, các đoạn mã khó và những lỗi cần tránh.
 
+## Giấy phép
+
+[MIT](LICENSE). Bạn được dùng, sửa và chia sẻ lại, miễn là giữ dòng bản quyền HuuAnh + Claude.
+
 ---
 
 <a id="english"></a>
@@ -107,3 +111,7 @@ Download [HAdropfile-source.zip](https://github.com/nasuchi/HAdropfile/raw/main/
 ### Rebuild it with AI
 
 Give [AI guide - rebuild HAdropfile.md](<AI guide - rebuild HAdropfile.md>) to a coding AI. It covers every feature, the hard parts of the code, and the pitfalls to avoid.
+
+### License
+
+[MIT](LICENSE). You may use, change and share it, as long as you keep the HuuAnh + Claude copyright notice.
